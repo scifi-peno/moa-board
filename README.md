@@ -21,7 +21,9 @@
 
 ## 배포
 
-`main` 브랜치에 올리면 Cloudflare Workers가 `npx cf deploy ./public` 으로 `public/` 폴더만 배포한다.
+주소: https://moa.scifi-peno.com (예비: https://moa-board.sifipeno.workers.dev)
+
+`npm install` 뒤 `npx cf auth login` 으로 로그인하고, `npx cf deploy ./public` 을 실행하면 `public/` 폴더만 배포된다. GitHub에 올리는 것만으로는 배포되지 않는다.
 
 ## 알아 둘 한계
 
