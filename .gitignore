@@ -1,0 +1,11 @@
+# 내려받은 도구와 임시 파일
+node_modules/
+.cloudflare/
+.DS_Store
+
+# 비밀 값
+.env*
+.dev.vars*
+
+# 내 작업 메모 (공개 저장소에 올리지 않는다)
+DEPLOY_CHECKLIST.md
