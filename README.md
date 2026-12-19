@@ -23,7 +23,7 @@
 
 주소: https://moa.scifi-peno.com (예비: https://moa-board.sifipeno.workers.dev)
 
-`npm install` 뒤 `npx cf auth login` 으로 로그인하고, `npx cf deploy ./public` 을 실행하면 `public/` 폴더만 배포된다. GitHub에 올리는 것만으로는 배포되지 않는다.
+`main` 브랜치에 올리면 Cloudflare가 `npx cf deploy ./public` 을 실행해 `public/` 폴더만 자동으로 배포한다. 손으로 배포하려면 `npm install` 뒤 `npx cf auth login` 으로 로그인하고 같은 명령을 실행한다.
 
 ## 알아 둘 한계
 
