@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="clarity.js" defer></script>
 </head>
 <body>
   <header class="topbar-wrap">
@@ -19,7 +20,7 @@
   </header>
 
   <main class="wrap center-stage">
-    <form id="auth-form" class="panel auth" novalidate>
+    <form id="auth-form" class="panel auth" novalidate data-clarity-mask="true">
       <div class="tabs" role="tablist">
         <button type="button" role="tab" data-mode="login" aria-selected="true">로그인</button>
         <button type="button" role="tab" data-mode="signup" aria-selected="false">회원가입</button>
@@ -37,6 +38,8 @@
       <p id="msg" class="msg" hidden></p>
     </form>
   </main>
+
+  <footer class="wrap footer">방문 분석을 위해 Microsoft Clarity를 사용하며, 클릭·스크롤 같은 이용 기록과 쿠키를 수집합니다. 카드에 쓴 내용은 가립니다.</footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js" integrity="sha384-FwcSWLQVADltHPNUvAcFYVAWQOxfo21+ooyn1d4/w2k41CctUzs4Fn9o3nO11RE7" crossorigin="anonymous"></script>
   <script src="app.js"></script>

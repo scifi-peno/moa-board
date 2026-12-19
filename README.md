@@ -11,6 +11,7 @@
 | `public/dashboard.html` | 로그인한 사람의 보드 목록, 새 보드 만들기, 링크 복사, 로그아웃 |
 | `public/board.html?id=보드id` | 보드 화면. 카드를 보고 붙인다. 보드 주인은 카드를 지운다 |
 | `public/app.js` | 모든 페이지가 같이 쓰는 함수: Supabase 연결(계정 · 보드 · 카드 · 사진 · 실시간), 알림, 시간 표시 |
+| `public/clarity.js` | Microsoft Clarity 방문자 분석. 실제 주소에서만 켜진다 |
 | `public/_headers` | 보안 헤더. 다른 사이트가 이 화면을 끼워 넣지 못하게 한다 |
 | `cloudflare.config.ts` · `package.json` | Cloudflare 배포 설정과 배포 도구(`cf`) 버전 |
 | `supabase/schema.sql` | 데이터베이스 표, 권한 규칙(RLS), 사진 저장소, 실시간 설정 |
