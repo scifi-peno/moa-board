@@ -400,3 +400,10 @@ textarea.input { height: auto; min-height: 128px; padding: 12px 14px; line-heigh
 }
 .create textarea.input { min-height: 96px; }
 .dash .empty { padding-bottom: 48px; }
+
+/* 개인정보 안내 (입력창의 버튼 위) */
+.notice {
+  margin: 0 0 16px; padding: 12px 14px; border-radius: var(--radius-sm);
+  background: var(--surface-2); color: var(--ink-2); font-size: 13px; line-height: 1.6;
+}
+.notice b { color: var(--ink); }
